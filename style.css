@@ -69,6 +69,7 @@ body { background: #fff; }
 .ag-series { column-count: 2; column-gap: 56px; }
 .ag-series figure { break-inside: avoid; margin: 0 0 56px; }
 .ag-series img { display: block; max-width: 100%; height: auto; }
+.ag-series figcaption { margin-top: 8px; font-size: 12px; color: #555; }
 @media (max-width: 640px) {
     .ag-series { column-count: 1; }
     .ag-series figure { margin-bottom: 32px; }
